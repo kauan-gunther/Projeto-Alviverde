@@ -10,7 +10,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg" width="80" />
   <p>
     <strong>Kauan | Técnico em Informática | 2026</strong> <br/>
-    <em>"Unindo a paixão pelo Verdão com o poder do código."</em>
+    <em>"Praticando programação usando meu time verdão"</em>
   </p>
 </div>
 
