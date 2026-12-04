@@ -10,7 +10,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg" width="80" />
   <p>
     <strong>Kauan | Técnico em Informática | 2026</strong> <br/>
-    <em>"Praticando programação usando meu time verdão"</em>
+    <em>"Usando oque eu aprendi em Programação junto com meu time"</em>
   </p>
 </div>
 
